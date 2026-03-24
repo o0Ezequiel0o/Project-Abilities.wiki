@@ -16,9 +16,10 @@ public abstract void OnInitialization(AbilityController controller, Transform sp
 * (**GameObject** source): The owner gameObject of this ability.
 * (**Ability** ability): The ability that controls the module.
 
-## Activate
+### Activate
 Called when an ability is activated.
 ```cs 
 public abstract void Activate(bool holding);
 ```
-bool holding: holding the use button down
+#### Parameters
+* (**bool** holding:) holding the use button down.
