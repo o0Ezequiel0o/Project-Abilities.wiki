@@ -23,3 +23,5 @@ public abstract void Activate(bool holding);
 ```
 #### Parameters
 * (**bool** holding:) holding the use button down.
+
+public virtual void Deactivate()
