@@ -6,6 +6,7 @@ Called when a module is added to a modular ability
 public abstract void OnInitialization(ModularAbilityController controller, Transform spawn, GameObject source, ModularAbility ability);
 ```
 ### Parameters
+
 **ModularAbilityController** controller
 
 ## Activate
