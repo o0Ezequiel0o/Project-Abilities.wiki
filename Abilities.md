@@ -1,13 +1,13 @@
 # AbilityModule
 
 ## OnInitialization
-Called when a module is added to a modular ability 
+Called when a module is added to an ability instance 
 ```cs 
-public abstract void OnInitialization(ModularAbilityController controller, Transform spawn, GameObject source, ModularAbility ability);
+public abstract void OnInitialization(AbilityController controller, Transform spawn, GameObject source, Ability ability);
 ```
 ### Parameters
 
-* (**ModularAbilityController** controller): The controller of this ability
+* (**AbilityController** controller): The controller of this ability
 * (**Transform** spawn): Where the abilities will be casted from
 
 ## Activate
