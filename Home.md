@@ -1,4 +1,4 @@
-#Class
+# Class
 ## Public Methods
 ### Method
 #### Parameters
