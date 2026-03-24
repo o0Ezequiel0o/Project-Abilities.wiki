@@ -6,7 +6,7 @@ public abstract class AbilityModule
 ## Public Methods
 ### OnInitialization
 Called when a module is added to an ability instance.
-```cs 
+```cs
 public abstract void OnInitialization(AbilityController controller, Transform spawn, GameObject source, Ability ability);
 ```
 #### Parameters
@@ -18,10 +18,20 @@ public abstract void OnInitialization(AbilityController controller, Transform sp
 
 ### Activate
 Called when an ability is activated.
-```cs 
+```cs
 public abstract void Activate(bool holding);
 ```
 #### Parameters
 * (**bool** holding:) holding the use button down.
 
+### Deactivate
+Called when an ability is deactivated.
+```cs
 public virtual void Deactivate()
+```
+
+### CanActivate
+Returns if the the module can be activated.
+```cs
+public abstract bool CanActivate();
+```
