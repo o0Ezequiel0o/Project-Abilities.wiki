@@ -11,10 +11,14 @@ public abstract void OnInitialization(AbilityController controller, Transform sp
 ```
 #### Parameters
 
-* (**AbilityController** controller): The controller of this ability.
-*  (**Transform** spawn): Where the abilities will be casted from.
-* (**GameObject** source): The owner gameObject of this ability.
-* (**Ability** ability): The ability that controls the module.
+* **AbilityController** Controller
+    * The controller of this ability.
+* **Transform** spawn
+    * Where the abilities will be casted from.
+* **GameObject** source
+    * The owner gameObject of this ability.
+* **Ability** ability
+    * The ability that controls the module.
 
 
 ***
