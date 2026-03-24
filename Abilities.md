@@ -1,11 +1,14 @@
 # AbilityModule
-
+Base class of all ability modules.
+```cs
+public abstract class AbilityModule
+```
 ## OnInitialization
 Called when a module is added to an ability instance.
 ```cs 
 public abstract void OnInitialization(AbilityController controller, Transform spawn, GameObject source, Ability ability);
 ```
-### Parameters
+#### Parameters
 
 *  (**AbilityController** controller): The controller of this ability.
 *  (**Transform** spawn): Where the abilities will be casted from.
