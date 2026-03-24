@@ -7,7 +7,8 @@ public abstract void OnInitialization(ModularAbilityController controller, Trans
 ```
 ### Parameters
 
-**ModularAbilityController** controller
+* (**ModularAbilityController** controller): The controller of this ability
+* (**Transform** spawn): Where the abilities will be casted from
 
 ## Activate
 Called when an ability is activated
