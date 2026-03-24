@@ -103,3 +103,5 @@ public virtual void Upgrade();
 ```cs
 public virtual void Destroy();
 ```
+
+#IAbility
