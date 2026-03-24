@@ -3,7 +3,7 @@ Base class of all ability modules.
 ```cs
 public abstract class AbilityModule
 ```
-## Methods
+## Public Methods
 ### OnInitialization
 Called when a module is added to an ability instance.
 ```cs 
