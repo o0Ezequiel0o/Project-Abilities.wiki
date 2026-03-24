@@ -1,17 +1,19 @@
 # AbilityModule
 
 ## OnInitialization
-Called when a module is added to an ability instance 
+Called when a module is added to an ability instance.
 ```cs 
 public abstract void OnInitialization(AbilityController controller, Transform spawn, GameObject source, Ability ability);
 ```
 ### Parameters
 
-* (**AbilityController** controller): The controller of this ability
-* (**Transform** spawn): Where the abilities will be casted from
+*  (**AbilityController** controller): The controller of this ability.
+*  (**Transform** spawn): Where the abilities will be casted from.
+* (**GameObject** source): The owner gameObject of this ability.
+* (**Ability** ability): The ability that controls the module.
 
 ## Activate
-Called when an ability is activated
+Called when an ability is activated.
 ```cs 
 public abstract void Activate(bool holding);
 ```
